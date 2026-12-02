@@ -115,7 +115,6 @@ services:
       # logback.configurationFile applies the config from JVM start; the jar's own
       # logback.xml logs to syslog host "log", and its startup error makes Spring abort.
       JAVA_OPTS: >-
-        -Xms1280m
         -Xmx1280m
         -Djava.security.egd=file:/dev/./urandom
         -Dlogback.configurationFile=/config/log/logback.xml
@@ -147,7 +146,6 @@ services:
     environment:
       spring_profiles_active: ${spring_profiles_active}
       JAVA_OPTS: >-
-        -Xms1280m
         -Xmx1280m
         -Djava.security.egd=file:/dev/./urandom
         -Dlogback.configurationFile=/config/log/logback.xml
@@ -179,7 +177,6 @@ services:
     environment:
       spring_profiles_active: ${spring_profiles_active}
       JAVA_OPTS: >-
-        -Xms386m
         -Xmx386m
         -Djava.security.egd=file:/dev/./urandom
         -Dlogback.configurationFile=/config/log/logback.xml
@@ -212,7 +209,6 @@ services:
     environment:
       spring_profiles_active: ${spring_profiles_active}
       JAVA_OPTS: >-
-        -Xms512m
         -Xmx512m
         -Djava.security.egd=file:/dev/./urandom
         -Dlogback.configurationFile=/config/log/logback.xml
@@ -244,7 +240,6 @@ services:
     environment:
       spring_profiles_active: ${spring_profiles_active}
       JAVA_OPTS: >-
-        -Xms512m
         -Xmx512m
         -Djava.security.egd=file:/dev/./urandom
         -Dlogback.configurationFile=/config/log/logback.xml
@@ -276,7 +271,6 @@ services:
     environment:
       spring_profiles_active: ${spring_profiles_active}
       JAVA_OPTS: >-
-        -Xms1024m
         -Xmx1024m
         -Djava.security.egd=file:/dev/./urandom
         -Dlogback.configurationFile=/config/log/logback.xml
@@ -308,7 +302,6 @@ services:
     environment:
       spring_profiles_active: ${spring_profiles_active}
       JAVA_OPTS: >-
-        -Xms768m
         -Xmx768m
         -Djava.security.egd=file:/dev/./urandom
         -Dlogback.configurationFile=/config/log/logback.xml
@@ -340,7 +333,6 @@ services:
     environment:
       spring_profiles_active: ${spring_profiles_active}
       JAVA_OPTS: >-
-        -Xms386m
         -Xmx386m
         -Djava.security.egd=file:/dev/./urandom
         -Dlogback.configurationFile=/config/log/logback.xml
@@ -366,7 +358,6 @@ services:
     environment:
       spring_profiles_active: ${spring_profiles_active}
       JAVA_OPTS: >-
-        -Xms386m
         -Xmx386m
         -Djava.security.egd=file:/dev/./urandom
         -Dlogback.configurationFile=/config/log/logback.xml
@@ -392,7 +383,6 @@ services:
     environment:
       spring_profiles_active: ${spring_profiles_active}
       JAVA_OPTS: >-
-        -Xms386m
         -Xmx386m
         -Djava.security.egd=file:/dev/./urandom
         -Dlogback.configurationFile=/config/log/logback.xml
