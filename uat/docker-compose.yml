@@ -80,7 +80,7 @@ services:
 
   openlmis-ui:
     restart: always
-    image: openlmis/openlmis-ui:${OL_UI_VERSION}
+    image: openlmisgambia/openlmis-ui:${OL_UI_VERSION}
     env_file: settings.env
     environment:
       BASE_PATH: /v2
